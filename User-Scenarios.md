@@ -16,3 +16,8 @@
 
 2. **Community Management:**  
    Ayşe receives a request from user Hakkı to join the community "Farmacy." She decides to follow Hakkı for 1 week so she can be sure that Hakkı is fit for Farmacy. Then after 1 week, she evaluates the request and decides to let Hakkı in.
+
+## User Scenario 3: Şenol Özgün
+
+1. **Creating a Community:** 
+Şenol özgün was into Outdoor hiking for years. He joins BoS to find like minded people. He finds that the system allows users to create and manage their own communities. Excited about starting his own community, Şenol özgün clicks on the "Create Community" button on the homepage. He's guided through a series of steps whise he provides essential details about his community, such as its name ("Dağcılar"), description, rules, and atleast one type of post so that people will have a format to share. For the format he chooses first a text to explain the hike and then pictures of the hike and at last he chooses a geolocation so other people can go there and hike. Şenol özgün appreciates the customization options available. Once the community is created, Şenol özgün invites some of his friends who share his passion for hiking to join Dağcılar. He also shares the link on his social media profiles and in relevant hiking forums to attract more members. To kickstart discussions and encourage engagement, Şenol özgün begins posting about his recent hiking experiences, favorite trails, and tips for beginners. He also encourages other members to share their own stories, photos, and recommendations. More users join Dağcılar and the community grows. Şenol özgün actively moderates the community, ensuring that discussions remain on-topic and respectful.
